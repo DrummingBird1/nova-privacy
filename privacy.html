@@ -30,7 +30,7 @@
   <a class="back" href="./">← Nova</a>
   <div class="badge">🔒 100% local — no servers, no tracking, no analytics</div>
   <h1>Privacy Policy — Nova</h1>
-  <p class="updated">Last updated: November 2026 (Nova 3.1.0)</p>
+  <p class="updated">Last updated: November 2026 (Nova 3.2.0)</p>
 
   <p><strong>Nova</strong> (a new-tab homepage extension) was built with a commitment to privacy. This document explains exactly what data is stored, what network requests are made, and which permissions the extension asks for.</p>
 
@@ -60,6 +60,16 @@
     <li><strong>What is not sent:</strong> nothing in the background and nothing without a click. No task, note or setting you did not ask to process.</li>
     <li><strong>Your key:</strong> stored only in this browser, in a separate local storage entry. It is not part of your settings, so it is not synced between devices and is not included in manual or folder backups, transfer codes or profiles. "Remove key and revoke access", and resetting the settings, delete it and revoke the site permission. Your consent choice is per device and is not synced.</li>
     <li>You can switch back to on-device AI, turn AI off, or turn off each use (adding tasks, notes, briefing) at any time.</li>
+  </ul>
+
+  <h2 id="firefox">In Firefox</h2>
+  <p>Everything on this page also applies to the Firefox version of Nova, with these differences:</p>
+  <ul>
+    <li><strong>AI:</strong> Firefox has no on-device AI engine that Nova can use. AI features work only with a cloud provider and your own API key, and they are off until you set them up.</li>
+    <li><strong>Data consent at install:</strong> Firefox lists two kinds of data: <strong>location</strong> (the weather widget sends coordinates or a city name to Open-Meteo) and <strong>search terms</strong> (search suggestions send what you type in the search box to DuckDuckGo). Both features are on by default and can be turned off in Settings.</li>
+    <li><strong>Data consent for cloud AI:</strong> only when you click the button that allows access to a provider, Firefox also asks for <strong>authentication information</strong> (your API key, which is sent to that provider) and <strong>personal communications</strong> (the text you ask to process, such as a note, a task sentence or the daily briefing). You can revoke them in Firefox's add-ons manager. Removing the key of the last provider with access, or resetting the AI settings, revokes them too. Without them Nova sends nothing to a provider.</li>
+    <li><strong>Storage and sync:</strong> your data is stored in the extension's storage in Firefox. If you turn sync on, only your settings are synced, through your Firefox account.</li>
+    <li><strong>Not available:</strong> the automatic folder backup and the <code>favicon</code> permission. Instead of a site icon Nova shows a letter, and no address is sent to an icon service.</li>
   </ul>
 
   <h2>Network requests</h2>
