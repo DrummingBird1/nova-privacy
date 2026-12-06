@@ -30,7 +30,7 @@
   <a class="back" href="./">← Nova</a>
   <div class="badge">🔒 100% local — no servers, no tracking, no analytics</div>
   <h1>Privacy Policy — Nova</h1>
-  <p class="updated">Last updated: November 2026 (Nova 3.2.0)</p>
+  <p class="updated">Last updated: December 2026 (Nova 4.0.0)</p>
 
   <p><strong>Nova</strong> (a new-tab homepage extension) was built with a commitment to privacy. This document explains exactly what data is stored, what network requests are made, and which permissions the extension asks for.</p>
 
@@ -38,7 +38,7 @@
   <p>All of your personal data is stored locally on your own device only, via <code>chrome.storage</code>, IndexedDB and the backup files you choose to create. We do not run any servers, we do not collect data, and we have no access to any of your information. There is no analytics, no tracking, and no advertising.</p>
 
   <h2>Data stored locally</h2>
-  <p>Your settings, tasks (including projects, tags and status), notes, links, habits, mood and water entries, your <strong>personal journal and goals</strong>, the statistics history behind the productivity hub, saved themes, profiles and preferences are stored in <code>chrome.storage.local</code> on your device. A background image you upload from your computer is stored in the extension's IndexedDB, and each saved profile keeps its own copy of that image there (since 3.1).</p>
+  <p>Your settings, tasks (including projects, tags and status), notes, links, habits, mood and water entries, your <strong>personal journal and goals</strong>, the statistics history behind the productivity hub, your day plan, goal progress log, weekly reviews and reading list (since 4.0), saved themes, profiles and preferences are stored in <code>chrome.storage.local</code> on your device. A background image you upload from your computer is stored in the extension's IndexedDB, and each saved profile keeps its own copy of that image there (since 3.1).</p>
   <p>The <strong>print your day</strong> sheet (since 3.1) is built from your local data only and goes only to your browser's print dialog. In guest mode, and while Nova is locked, no personal content is put on it.</p>
   <p>If you enable <strong>sync</strong> (off by default), <strong>your settings only</strong> are synced through Google's <code>chrome.storage.sync</code> — between your own browsers, under your own Google account. Tasks, notes, journal, goals and the rest of your data are not synced.</p>
   <p>A PIN lock (for the whole screen or for a single note) stores a hash (SHA-256) of the code on your device. It is privacy against a casual glance, <strong>not encryption</strong>: the text itself is stored as usual.</p>
@@ -56,10 +56,17 @@
   <h3>Cloud engine with your own API key (optional, new in 3.2)</h3>
   <p>In the <strong>AI</strong> tab of Settings you can instead choose a cloud provider: <strong>Claude (Anthropic)</strong>, <strong>OpenAI</strong> or <strong>Google Gemini</strong>. This is off by default and only works after you have done every step yourself: chosen a provider, ticked an explicit consent box, allowed Chrome's site-access prompt for that provider, and pasted <strong>your own</strong> API key.</p>
   <ul>
-    <li><strong>What is sent:</strong> only the text you asked to process with that click (the task sentence for ✨, a note's text for summarize / improve / extract tasks, or the daily-briefing draft), plus the model name you chose. It goes <strong>directly from your browser to the provider</strong>, under your own account and the provider's terms and privacy policy. It does not pass through a Nova server (there is none) and is not sent to us.</li>
+    <li><strong>What is sent:</strong> only the text you asked to process with that click (the task sentence for ✨, a note's text for summarize / improve / extract tasks, or the daily-briefing draft; for the 4.0 features, see <a href="#ask">below</a>), plus the model name you chose. It goes <strong>directly from your browser to the provider</strong>, under your own account and the provider's terms and privacy policy. It does not pass through a Nova server (there is none) and is not sent to us.</li>
     <li><strong>What is not sent:</strong> nothing in the background and nothing without a click. No task, note or setting you did not ask to process.</li>
     <li><strong>Your key:</strong> stored only in this browser, in a separate local storage entry. It is not part of your settings, so it is not synced between devices and is not included in manual or folder backups, transfer codes or profiles. "Remove key and revoke access", and resetting the settings, delete it and revoke the site permission. Your consent choice is per device and is not synced.</li>
     <li>You can switch back to on-device AI, turn AI off, or turn off each use (adding tasks, notes, briefing) at any time.</li>
+  </ul>
+
+  <h3 id="ask">Task steps and asking about your data (new in 4.0)</h3>
+  <p>Both features use the engine you chose: on your device, or a cloud provider with your own key.</p>
+  <ul>
+    <li><strong>Task steps:</strong> when you ask for suggested steps, only the text of that task is sent. Nothing is added to your list until you approve it.</li>
+    <li><strong>Ask (experimental):</strong> in the Ask tab you tick, separately for each provider, which categories to attach: tasks, habits, goals, calendar events (the next 14 days) and your personal journal (the last 7 days). <strong>Everything is off by default, and notes are never included.</strong> Before sending you can see exactly the text that will be sent, together with your question. Nothing is sent without a click, the answer is shown as text and cannot perform actions, and the tab is blocked in guest mode and while Nova is locked. Your choice is stored only in this browser and is not synced.</li>
   </ul>
 
   <h2 id="firefox">In Firefox</h2>
@@ -67,13 +74,14 @@
   <ul>
     <li><strong>AI:</strong> Firefox has no on-device AI engine that Nova can use. AI features work only with a cloud provider and your own API key, and they are off until you set them up.</li>
     <li><strong>Data consent at install:</strong> Firefox lists two kinds of data: <strong>location</strong> (the weather widget sends coordinates or a city name to Open-Meteo) and <strong>search terms</strong> (search suggestions send what you type in the search box to DuckDuckGo). Both features are on by default and can be turned off in Settings.</li>
-    <li><strong>Data consent for cloud AI:</strong> only when you click the button that allows access to a provider, Firefox also asks for <strong>authentication information</strong> (your API key, which is sent to that provider) and <strong>personal communications</strong> (the text you ask to process, such as a note, a task sentence or the daily briefing). You can revoke them in Firefox's add-ons manager. Removing the key of the last provider with access, or resetting the AI settings, revokes them too. Without them Nova sends nothing to a provider.</li>
+    <li><strong>Data consent for cloud AI:</strong> only when you click the button that allows access to a provider, Firefox also asks for <strong>authentication information</strong> (your API key, which is sent to that provider) and <strong>personal communications</strong> (the text you ask to process, such as a note, a task sentence or the daily briefing, including the categories you ticked in the Ask tab). You can revoke them in Firefox's add-ons manager. Removing the key of the last provider with access, or resetting the AI settings, revokes them too. Without them Nova sends nothing to a provider.</li>
     <li><strong>Storage and sync:</strong> your data is stored in the extension's storage in Firefox. If you turn sync on, only your settings are synced, through your Firefox account.</li>
     <li><strong>Not available:</strong> the automatic folder backup and the <code>favicon</code> permission. Instead of a site icon Nova shows a letter, and no address is sent to an icon service.</li>
   </ul>
 
   <h2>Network requests</h2>
   <p>The extension only contacts external services <strong>when needed, for features you've turned on</strong>:</p>
+  <p>The calculator, reading list, day planner, goals and breathing break work locally and make no network requests of their own. The reading list does not fetch the pages you save.</p>
   <table>
     <thead>
       <tr><th>Service</th><th>When it's used</th><th>What's sent</th><th>Their policy</th></tr>
@@ -81,7 +89,7 @@
     <tbody>
       <tr>
         <td>Open-Meteo</td>
-        <td>Weather widget</td>
+        <td>Weather widget or forecast widget</td>
         <td>Coordinates or city name</td>
         <td><a href="https://open-meteo.com/en/terms">open-meteo.com</a></td>
       </tr>
@@ -112,7 +120,7 @@
       <tr>
         <td>Anthropic / OpenAI / Google (Gemini)</td>
         <td>Only if you chose a cloud AI engine in Settings, entered your own key and pressed an AI action</td>
-        <td>The text you asked to process and the model name</td>
+        <td>The text you asked to process (in the Ask tab: your question and the categories you ticked) and the model name</td>
         <td><a href="https://www.anthropic.com/privacy">anthropic.com</a> · <a href="https://openai.com/policies/privacy-policy">openai.com</a> · <a href="https://policies.google.com/privacy">policies.google.com</a></td>
       </tr>
       <tr>
