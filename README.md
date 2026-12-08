@@ -19,11 +19,27 @@ No accounts, no tracking, no servers — just your data, on your device.
 
 ## What is Nova Homepage?
 
-Nova replaces Chrome's new-tab page with a calm, personal dashboard: a clock, the weather, your tasks, a Pomodoro timer, and a smart search bar, all in one place. Every widget is optional, every color and background is customizable, and the whole thing works in 18 languages with full right-to-left support. Version 3 adds a free-form dashboard builder and a built-in productivity hub.
+Nova replaces Chrome's new-tab page with a calm, personal dashboard: a clock, the weather, your tasks, a Pomodoro timer, and a smart search bar, all in one place. Every widget is optional, every color and background is customizable, and the whole thing works in 18 languages with full right-to-left support. Version 3 added a free-form dashboard builder and a built-in productivity hub, and version 4 adds day planning, goals with a weekly review and four new widgets.
 
 This repository hosts the project's public-facing site (this README, the [landing page](https://drummingbird1.github.io/nova-privacy/), and the [privacy policy](https://drummingbird1.github.io/nova-privacy/privacy.html)) via GitHub Pages. It does not contain the extension's source code.
 
 ## Features
+
+**New in 4.0:**
+
+- 🗓️ **Day planning** — fits your tasks into the free time between calendar events, by what's overdue, due date and priority. Lock, move, plan again or start a focus session. No AI
+- 🏁 **Goals and weekly review** — link tasks and habits to a goal, see what moved, and write a weekly review, with a gentle reminder once a week
+- 🧰 **Four new widgets** — forecast (hourly and 7 days), calculator and conversions (offline, no currencies), reading list (does not fetch the saved pages) and breathing break. Off by default
+- 🪄 **First-run setup and ready-made layouts** — a four-step wizard you can finish at any step, and five layouts in the widget gallery, with confirmation and undo
+- ✨ **AI task steps and an experimental Ask tab** — steps are previewed before they are added. In Ask you consent per provider and per category, everything is off by default and notes are never included. Neither has been tested yet with a real provider or Chrome's on-device model
+- 🛠️ **Safer storage and fixes** — if reading storage fails, Nova does not write over your data. No new permissions
+
+**New in 3.2:**
+
+- ☁️ **Optional cloud AI with your own key** (Claude, OpenAI or Gemini), off by default
+- 📝 **AI for notes** — summarize, improve wording or extract tasks
+- ⚙️ **Search in Settings**, per-category reset, and item-by-item merging of edits made in several tabs
+- 🎨 **A new visual identity**, and stock quotes now come from Yahoo Finance
 
 **New in 3.1:**
 

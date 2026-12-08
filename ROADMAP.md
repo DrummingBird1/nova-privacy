@@ -13,11 +13,12 @@ A high-level look at where Nova Homepage has been and where it may go. Ideas are
 | 3.0 | Dashboard builder, productivity hub (tasks, habits, planner, insights), on-device smart features, and 18 interface languages. |
 | 3.0.1 | Bug-fix release: sync, layout, accessibility and reliability fixes. No new permissions. |
 | 3.1 | Smart add in all 18 languages, a print-friendly day sheet, a background image for each profile, and WCAG AA contrast for the automatic backgrounds. No new permissions. |
+| 3.2 | Optional cloud AI with your own key, AI for notes, search in Settings, item-by-item merging across open tabs, and a new visual identity. |
+| 4.0 | Day planning, goals and weekly review, four new widgets, first-run setup with ready-made layouts, AI task steps and an experimental Ask tab. No new permissions. |
 
 ## Ideas being considered
 
 - Native-speaker review of the translations, especially the smart-add phrases in the 16 languages beyond English and Hebrew.
-- Merging edits from several open tabs item by item, so two simultaneous edits never overwrite each other.
 - Layout polish for small browser windows.
 - A Firefox port.
 
