@@ -103,3 +103,5 @@ Found a bug or have a suggestion? [Open an issue](https://github.com/DrummingBir
 ---
 
 <div align="center">© 2026 Nova Homepage. All data stays on your device.</div>
+
+Made by Solvaris · [More games, extensions and tools](https://solvaris-website.vercel.app)
