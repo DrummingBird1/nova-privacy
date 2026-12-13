@@ -106,4 +106,6 @@ Nova חינמי, ללא פרסומות, ונבנה באופן עצמאי. אם �
 
 <div align="center">© 2026 Nova Homepage. כל הנתונים נשארים על המכשיר שלכם.</div>
 
+נוצר על ידי Solvaris · [עוד משחקים, תוספים וכלים](https://solvaris-website.vercel.app/he/)
+
 </div>
