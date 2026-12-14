@@ -96,7 +96,7 @@ Nova Homepage זמין ב[חנות האינטרנט של Chrome](https://chromew
 
 Nova חינמי, ללא פרסומות, ונבנה באופן עצמאי. אם הוא מרוויח מקום בטאב החדש שלכם:
 
-[❤️ Patreon](https://www.patreon.com/c/IdanLights) · [☕ Ko-fi](https://ko-fi.com/idanlights) · [☕ Buy Me a Coffee](https://buymeacoffee.com/MrIdan)
+[❤️ Patreon](https://www.patreon.com/c/Solvaris) · [☕ Ko-fi](https://ko-fi.com/idanlights) · [☕ Buy Me a Coffee](https://buymeacoffee.com/solvaris)
 
 ## יצירת קשר
 
