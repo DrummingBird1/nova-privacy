@@ -94,7 +94,7 @@ See [Releases](https://github.com/DrummingBird1/nova-privacy/releases) for what 
 
 Nova is free, ad-free, and built independently. If it earns a spot on your new tab:
 
-[❤️ Patreon](https://www.patreon.com/c/IdanLights) · [☕ Ko-fi](https://ko-fi.com/idanlights) · [☕ Buy Me a Coffee](https://buymeacoffee.com/MrIdan)
+[❤️ Patreon](https://www.patreon.com/c/Solvaris) · [☕ Ko-fi](https://ko-fi.com/idanlights) · [☕ Buy Me a Coffee](https://buymeacoffee.com/solvaris)
 
 ## Contact
 
