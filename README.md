@@ -94,7 +94,7 @@ See [Releases](https://github.com/DrummingBird1/nova-privacy/releases) for what 
 
 Nova is free, ad-free, and built independently. If it earns a spot on your new tab:
 
-[❤️ Patreon](https://www.patreon.com/c/Solvaris) · [☕ Ko-fi](https://ko-fi.com/idanlights) · [☕ Buy Me a Coffee](https://buymeacoffee.com/solvaris)
+[❤️ Patreon](https://www.patreon.com/c/Solvaris) · [☕ Ko-fi](https://ko-fi.com/solvaris1) · [☕ Buy Me a Coffee](https://buymeacoffee.com/solvaris)
 
 ## Contact
 
@@ -104,4 +104,4 @@ Found a bug or have a suggestion? [Open an issue](https://github.com/DrummingBir
 
 <div align="center">© 2026 Nova Homepage. All data stays on your device.</div>
 
-Made by Solvaris · [More games, extensions and tools](https://solvaris-website.vercel.app)
+Made by Solvaris · [More games, extensions and tools](https://solvaris-website.pages.dev)

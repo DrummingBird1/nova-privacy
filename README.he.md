@@ -96,7 +96,7 @@ Nova Homepage זמין ב[חנות האינטרנט של Chrome](https://chromew
 
 Nova חינמי, ללא פרסומות, ונבנה באופן עצמאי. אם הוא מרוויח מקום בטאב החדש שלכם:
 
-[❤️ Patreon](https://www.patreon.com/c/Solvaris) · [☕ Ko-fi](https://ko-fi.com/idanlights) · [☕ Buy Me a Coffee](https://buymeacoffee.com/solvaris)
+[❤️ Patreon](https://www.patreon.com/c/Solvaris) · [☕ Ko-fi](https://ko-fi.com/solvaris1) · [☕ Buy Me a Coffee](https://buymeacoffee.com/solvaris)
 
 ## יצירת קשר
 
@@ -106,6 +106,6 @@ Nova חינמי, ללא פרסומות, ונבנה באופן עצמאי. אם �
 
 <div align="center">© 2026 Nova Homepage. כל הנתונים נשארים על המכשיר שלכם.</div>
 
-נוצר על ידי Solvaris · [עוד משחקים, תוספים וכלים](https://solvaris-website.vercel.app/he/)
+נוצר על ידי Solvaris · [עוד משחקים, תוספים וכלים](https://solvaris-website.pages.dev/he/)
 
 </div>
