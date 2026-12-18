@@ -19,11 +19,22 @@ No accounts, no tracking, no servers — just your data, on your device.
 
 ## What is Nova Homepage?
 
-Nova replaces Chrome's new-tab page with a calm, personal dashboard: a clock, the weather, your tasks, a Pomodoro timer, and a smart search bar, all in one place. Every widget is optional, every color and background is customizable, and the whole thing works in 18 languages with full right-to-left support. Version 3 added a free-form dashboard builder and a built-in productivity hub, and version 4 adds day planning, goals with a weekly review and four new widgets.
+Nova replaces Chrome's new-tab page with a calm, personal dashboard: a clock, the weather, your tasks, a Pomodoro timer, and a smart search bar, all in one place. Every widget is optional, every color and background is customizable, and the whole thing works in 18 languages with full right-to-left support. Version 3 added a free-form dashboard builder and a built-in productivity hub, version 4 added day planning, goals with a weekly review and four widgets, and version 5 makes focus and calendars reliable and adds a morning start and an evening close.
 
 This repository hosts the project's public-facing site (this README, the [landing page](https://drummingbird1.github.io/nova-privacy/), and the [privacy policy](https://drummingbird1.github.io/nova-privacy/privacy.html)) via GitHub Pages. It does not contain the extension's source code.
 
 ## Features
+
+<img src="assets/shots/en/focus.gif" width="800" alt="Starting a focus session, opening another page and coming back to the right time" />
+
+**New in 5.0:**
+
+- 🎯 **Focus that keeps going** — focus, timer and stopwatch keep the right time when you leave the tab, close it or open several
+- 📆 **Up to five calendars** — iCal links from Google Calendar, Outlook, Microsoft 365, iCloud and other servers. Access is requested for one server at a time, and private links stay hidden and on your device
+- ⏰ **Reminders in your own words** — times in natural language in 18 languages, with "Done" and "Snooze" in the notification
+- 🌅 **A day that starts and ends** — pick up to three tasks in the morning, and move what is left to tomorrow in the evening
+- 🔥 **Forgiving habits and more ways to repeat** — mark yesterday, skip, or set a weekly goal; tasks can repeat monthly, on workdays or some days after completion
+- 🛟 **Restore points** — daily, and before big changes. No new required permissions, and no website access at install
 
 **New in 4.0:**
 
@@ -84,7 +95,7 @@ Nova Homepage is available on the [Chrome Web Store](https://chromewebstore.goog
 
 ## Privacy
 
-All your data — settings, tasks, notes, habits — stays on your device (`chrome.storage`) or syncs only through your own Google account via Chrome's built-in sync. Nova has no backend and no analytics. Weather, crypto prices, and background photos are fetched directly from their providers (Open-Meteo, CoinGecko, Picsum) only when those features are turned on. Full details: [privacy policy](https://drummingbird1.github.io/nova-privacy/privacy.html).
+All your data — settings, tasks, notes, habits — stays on your device (`chrome.storage`) or syncs only through your own Google account via Chrome's built-in sync. Nova has no backend and no analytics. Weather, crypto prices, and background photos are fetched directly from their providers (Open-Meteo, CoinGecko, Picsum) only while those features are on. Weather is on by default and can be turned off. Full details: [privacy policy](https://drummingbird1.github.io/nova-privacy/privacy.html).
 
 ## Version history
 
@@ -104,4 +115,4 @@ Found a bug or have a suggestion? [Open an issue](https://github.com/DrummingBir
 
 <div align="center">© 2026 Nova Homepage. All data stays on your device.</div>
 
-Made by Solvaris · [More games, extensions and tools](https://solvaris-website.pages.dev)
+Made by Solvaris · [More games, extensions and tools](https://solvaris-website.pages.dev/)
