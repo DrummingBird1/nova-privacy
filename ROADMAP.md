@@ -15,6 +15,7 @@ A high-level look at where Nova Homepage has been and where it may go. Ideas are
 | 3.1 | Smart add in all 18 languages, a print-friendly day sheet, a background image for each profile, and WCAG AA contrast for the automatic backgrounds. No new permissions. |
 | 3.2 | Optional cloud AI with your own key, AI for notes, search in Settings, item-by-item merging across open tabs, and a new visual identity. |
 | 4.0 | Day planning, goals and weekly review, four new widgets, first-run setup with ready-made layouts, AI task steps and an experimental Ask tab. No new permissions. |
+| 5.0 | Focus that keeps running across tabs, up to five calendars, reminders in natural language, a morning start and an evening close, forgiving habits, and restore points. No website access at install. |
 
 ## Ideas being considered
 

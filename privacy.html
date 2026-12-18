@@ -30,7 +30,7 @@
   <a class="back" href="./">← Nova</a>
   <div class="badge">🔒 100% local — no servers, no tracking, no analytics</div>
   <h1>Privacy Policy — Nova</h1>
-  <p class="updated">Last updated: December 2026 (Nova 4.0.0)</p>
+  <p class="updated">Last updated: December 2026 (Nova 5.0.0)</p>
 
   <p><strong>Nova</strong> (a new-tab homepage extension) was built with a commitment to privacy. This document explains exactly what data is stored, what network requests are made, and which permissions the extension asks for.</p>
 
@@ -40,8 +40,20 @@
   <h2>Data stored locally</h2>
   <p>Your settings, tasks (including projects, tags and status), notes, links, habits, mood and water entries, your <strong>personal journal and goals</strong>, the statistics history behind the productivity hub, your day plan, goal progress log, weekly reviews and reading list (since 4.0), saved themes, profiles and preferences are stored in <code>chrome.storage.local</code> on your device. A background image you upload from your computer is stored in the extension's IndexedDB, and each saved profile keeps its own copy of that image there (since 3.1).</p>
   <p>The <strong>print your day</strong> sheet (since 3.1) is built from your local data only and goes only to your browser's print dialog. In guest mode, and while Nova is locked, no personal content is put on it.</p>
-  <p>If you enable <strong>sync</strong> (off by default), <strong>your settings only</strong> are synced through Google's <code>chrome.storage.sync</code> — between your own browsers, under your own Google account. Tasks, notes, journal, goals and the rest of your data are not synced.</p>
+  <p>If you enable <strong>sync</strong> (off by default), <strong>your settings only</strong> are synced through Google's <code>chrome.storage.sync</code> — between your own browsers, under your own Google account. Tasks, notes, journal, goals and the rest of your data are not synced. <strong>Private calendar links are not synced</strong> (see <a href="#calendars">Calendars</a>).</p>
+  <p><strong>Days of use:</strong> so that Nova can suggest rating it once (only on the About screen), it counts on your device the days on which it was opened. The number is not sent anywhere, not included in backups and not synced.</p>
   <p>A PIN lock (for the whole screen or for a single note) stores a hash (SHA-256) of the code on your device. It is privacy against a casual glance, <strong>not encryption</strong>: the text itself is stored as usual.</p>
+
+  <h2 id="calendars">Calendars (extended in 5.0)</h2>
+  <p>You can connect up to five iCal links. Nova only reads them, directly from your browser to the calendar's server, without signing in to an account.</p>
+  <ul>
+    <li>For Google Calendar, Outlook, Microsoft 365 and iCloud, your browser asks you for access to <strong>that one server</strong>, and only when you connect the link. Other servers are read only if they allow it.</li>
+    <li>A <strong>private link</strong> gives access to the calendar to anyone who has it. Nova therefore hides it on screen and keeps it on your device: it is not synced, not part of transfer codes or restore points, and included in a backup file only if you tick that option.</li>
+    <li>The events that were read are kept on your device so they show quickly, without the calendar's address.</li>
+  </ul>
+
+  <h2>Restore points (new in 5.0)</h2>
+  <p>Nova keeps a copy of your settings and data on your device once a day, and before an import, a profile switch, a reset, a restore or an upgrade of the data format: up to 7 daily copies and up to 20 copies made before an action. They are kept in a separate browser database, up to 20 MB in total, are not encrypted and do not leave your device. After a reset, one copy from before the reset is kept so that you can go back. Removing the extension deletes all of them.</p>
 
   <h2>Backups</h2>
   <ul>
@@ -73,14 +85,14 @@
   <p>Everything on this page also applies to the Firefox version of Nova, with these differences:</p>
   <ul>
     <li><strong>AI:</strong> Firefox has no on-device AI engine that Nova can use. AI features work only with a cloud provider and your own API key, and they are off until you set them up.</li>
-    <li><strong>Data consent at install:</strong> Firefox lists two kinds of data: <strong>location</strong> (the weather widget sends coordinates or a city name to Open-Meteo) and <strong>search terms</strong> (search suggestions send what you type in the search box to DuckDuckGo). Both features are on by default and can be turned off in Settings.</li>
+    <li><strong>Data consent at install:</strong> Firefox lists two kinds of data: <strong>location</strong> (the weather widget sends coordinates or a city name to Open-Meteo) and <strong>search terms</strong> (search suggestions send what you type in the search box to DuckDuckGo). Weather is on by default. Search suggestions are off for new users; if you upgraded, they stay as you had them. Both can be turned off in Settings.</li>
     <li><strong>Data consent for cloud AI:</strong> only when you click the button that allows access to a provider, Firefox also asks for <strong>authentication information</strong> (your API key, which is sent to that provider) and <strong>personal communications</strong> (the text you ask to process, such as a note, a task sentence or the daily briefing, including the categories you ticked in the Ask tab). You can revoke them in Firefox's add-ons manager. Removing the key of the last provider with access, or resetting the AI settings, revokes them too. Without them Nova sends nothing to a provider.</li>
     <li><strong>Storage and sync:</strong> your data is stored in the extension's storage in Firefox. If you turn sync on, only your settings are synced, through your Firefox account.</li>
     <li><strong>Not available:</strong> the automatic folder backup and the <code>favicon</code> permission. Instead of a site icon Nova shows a letter, and no address is sent to an icon service.</li>
   </ul>
 
   <h2>Network requests</h2>
-  <p>The extension only contacts external services <strong>when needed, for features you've turned on</strong>:</p>
+  <p>The extension only contacts external services <strong>when needed, for features that are on</strong>. Weather is on from the start and can be turned off; the other features in the table are off until you turn them on:</p>
   <p>The calculator, reading list, day planner, goals and breathing break work locally and make no network requests of their own. The reading list does not fetch the pages you save.</p>
   <table>
     <thead>
@@ -89,7 +101,7 @@
     <tbody>
       <tr>
         <td>Open-Meteo</td>
-        <td>Weather widget or forecast widget</td>
+        <td>Weather widget (on by default) or forecast widget</td>
         <td>Coordinates or city name</td>
         <td><a href="https://open-meteo.com/en/terms">open-meteo.com</a></td>
       </tr>
@@ -101,15 +113,15 @@
       </tr>
       <tr>
         <td>DuckDuckGo</td>
-        <td>Only if search suggestions are enabled</td>
+        <td>Only if you turned on search suggestions (off for new users)</td>
         <td>Search text as you type</td>
         <td><a href="https://duckduckgo.com/privacy">duckduckgo.com</a></td>
       </tr>
       <tr>
-        <td>Frankfurter (<code>api.frankfurter.app</code>)</td>
+        <td>Frankfurter (<code>api.frankfurter.dev</code>)</td>
         <td>Only if currency conversion in search is enabled</td>
         <td>The two currency codes (for example USD and EUR), no amounts</td>
-        <td><a href="https://www.frankfurter.app/">frankfurter.app</a></td>
+        <td><a href="https://frankfurter.dev/">frankfurter.dev</a></td>
       </tr>
       <tr>
         <td>Yahoo Finance (<code>query1.finance.yahoo.com</code>)</td>
@@ -142,30 +154,37 @@
         <td><a href="https://policies.google.com/privacy">policies.google.com</a></td>
       </tr>
       <tr>
+        <td>Google Calendar, Outlook, Microsoft 365, iCloud</td>
+        <td>Only if you connected a calendar link from that service</td>
+        <td>A request to the link you pasted</td>
+        <td>Up to that service</td>
+      </tr>
+      <tr>
         <td>Addresses you enter yourself</td>
-        <td>News (RSS/Atom), upcoming calendar (<code>.ics</code>), or a background image from a URL</td>
+        <td>News (RSS/Atom), a calendar on another server (<code>.ics</code>), or a background image from a URL</td>
         <td>An ordinary request to that address, sent directly from your browser</td>
         <td>Up to the owner of that address</td>
       </tr>
     </tbody>
   </table>
-  <p>All requests are encrypted (HTTPS) and sent directly from your browser, never through us. As with any network request, the service sees your IP address and ordinary browser details. Every one of these features can be turned off from Settings.</p>
+  <p>Requests are sent directly from your browser, never through us. Requests to the services in the table are encrypted (HTTPS); an address you enter yourself is loaded as you typed it, so an <code>http://</code> address is not encrypted. As with any network request, the service sees your IP address and ordinary browser details. Every one of these features can be turned off from Settings.</p>
 
   <h2>Permissions and how they're used</h2>
   <ul>
     <li><code>storage</code> — store your settings and data locally.</li>
     <li><code>geolocation</code> — location for the weather widget (you can enter a city manually instead).</li>
     <li><code>favicon</code> — display site icons locally, with no external request.</li>
-    <li><code>alarms</code> — local background alerts: the end of a Pomodoro session, and reminders for habits and tasks that you gave a reminder time. No other use.</li>
+    <li><code>alarms</code> — local background alerts: the end of a focus session or timer, and reminders for habits and tasks that you gave a reminder time. No other use.</li>
   </ul>
+  <p>Since 5.0, Nova has no website access at install.</p>
   <p><strong>Optional permissions</strong> (requested only when you turn the feature on, not at install time):</p>
   <ul>
     <li><code>topSites</code> — suggest quick links from your most-visited sites (read locally only).</li>
     <li><code>bookmarks</code> — show bookmarks in the quick-access panel (read locally only).</li>
     <li><code>sessions</code> — show recently closed tabs (read locally only).</li>
     <li><code>tabs</code> — search across your open tabs: titles and addresses are read locally to show matches and to switch to the tab you pick.</li>
-    <li><code>notifications</code> — system notifications for a finished Pomodoro and for the reminders you set.</li>
-    <li>Access to <code>api.coingecko.com</code>, <code>api.frankfurter.app</code>, <code>query1.finance.yahoo.com</code> and <code>en.wikipedia.org</code>, and, only for a cloud AI engine, <code>api.anthropic.com</code>, <code>api.openai.com</code> and <code>generativelanguage.googleapis.com</code> — requested only when you turn on the matching feature in the table above.</li>
+    <li><code>notifications</code> — system notifications for a finished focus session or timer and for the reminders you set.</li>
+    <li>Access to <code>duckduckgo.com</code>, <code>calendar.google.com</code>, <code>outlook.office365.com</code>, <code>outlook.live.com</code>, <code>*.icloud.com</code>, <code>api.coingecko.com</code>, <code>query1.finance.yahoo.com</code> and <code>en.wikipedia.org</code>, and, only for a cloud AI engine, <code>api.anthropic.com</code>, <code>api.openai.com</code> and <code>generativelanguage.googleapis.com</code> — requested only when you turn on the matching feature in the table above.</li>
   </ul>
   <p>Data read from <code>topSites</code>/<code>bookmarks</code>/<code>sessions</code>/<code>tabs</code> is <strong>never transmitted anywhere</strong> — it is used only to display it on the page.</p>
 
