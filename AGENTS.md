@@ -19,7 +19,7 @@ Public website for the Nova Homepage browser extension, served by GitHub Pages f
 
 - `index.html`, `privacy.html` - English pages. `he/index.html` - Hebrew landing page.
 - `assets/` - stylesheet, script, fonts, icons, Open Graph image, screenshots (`shots/`) and release banners.
-- `README.md`, `README.he.md`, `ROADMAP.md`, `SECURITY.md` - repository documents.
+- `README.md`, `README.he.md`, `ROADMAP.md`, `SECURITY.md` - repository documents. `LICENSE` - MIT.
 - `.github/FUNDING.yml` - sponsor links.
 
 ## Rules for this repository
