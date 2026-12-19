@@ -31,5 +31,5 @@ Public website for the Nova Homepage browser extension, served by GitHub Pages f
 ## Run / Test
 
 - No tests and no build step: the site is static HTML, CSS and JavaScript.
-- Preview locally with any static server bound to `127.0.0.1`, for example `python -m http.server 8000 --bind 127.0.0.1`, then open `http://127.0.0.1:8000/`.
+- Preview locally with any static server bound to `127.0.0.1`, for example `uv run python -m http.server 8000 --bind 127.0.0.1`, then open `http://127.0.0.1:8000/`.
 - Before a merge, open both languages of each page and check that links, images and the language switch work.
