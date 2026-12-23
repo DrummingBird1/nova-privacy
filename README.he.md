@@ -7,11 +7,11 @@
 **דף בית יפהפה ופרטי לטאב חדש בכרום.**
 בלי חשבונות, בלי מעקב, בלי שרתים — רק הנתונים שלך, על המכשיר שלך.
 
-[האתר החי](https://drummingbird1.github.io/nova-privacy/) · [מדיניות פרטיות](https://drummingbird1.github.io/nova-privacy/privacy.html) · [גרסאות (Releases)](https://github.com/DrummingBird1/nova-privacy/releases) · [תמיכה בפרויקט](#תמיכה)
+[האתר החי](https://drummingbird1.github.io/nova-privacy/) · [מדיניות פרטיות](https://drummingbird1.github.io/nova-privacy/privacy.html) · [גרסאות (Releases)](https://github.com/DrummingBird1/nova-privacy/releases)
 
 🗺️ [מפת דרכים (Roadmap)](ROADMAP.md)
 
-🌐 **קרא/י בשפה אחרת:** [English](README.md)
+<a href="README.md">English</a> · <b>עברית</b> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.ru.md">Русский</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.pt.md">Português</a> · <a href="docs/readme/README.it.md">Italiano</a> · <a href="docs/readme/README.nl.md">Nederlands</a> · <a href="docs/readme/README.pl.md">Polski</a> · <a href="docs/readme/README.tr.md">Türkçe</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.th.md">ไทย</a> · <a href="docs/readme/README.vi.md">Tiếng Việt</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a>
 
 </div>
 
@@ -103,12 +103,6 @@ Nova Homepage זמין ב[חנות האינטרנט של Chrome](https://chromew
 
 ראו [Releases](https://github.com/DrummingBird1/nova-privacy/releases) למה השתנה בכל גרסה.
 
-## תמיכה
-
-Nova חינמי, ללא פרסומות, ונבנה באופן עצמאי. אם הוא מרוויח מקום בטאב החדש שלכם:
-
-[❤️ Patreon](https://www.patreon.com/c/Solvaris) · [☕ Ko-fi](https://ko-fi.com/solvaris1) · [☕ Buy Me a Coffee](https://buymeacoffee.com/solvaris)
-
 ## יצירת קשר
 
 מצאתם באג או יש לכם הצעה? [פתחו issue](https://github.com/DrummingBird1/nova-privacy/issues).
@@ -117,6 +111,31 @@ Nova חינמי, ללא פרסומות, ונבנה באופן עצמאי. אם �
 
 <div align="center">© 2026 Nova Homepage. כל הנתונים נשארים על המכשיר שלכם.</div>
 
-נוצר על ידי Solvaris · [עוד משחקים, תוספים וכלים](https://solvaris-website.pages.dev/he/)
-
 </div>
+
+<!-- solvaris-links:start -->
+
+---
+
+<p align="center" dir="rtl">
+  <b>נוצר על ידי Solvaris</b><br>
+  <a href="https://solvaris-website.pages.dev/he/projects/nova/">דף הפרויקט</a> · <a href="https://solvaris-website.pages.dev/he/">עוד אפליקציות, משחקים ותוספים</a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/@solvaris-studio"><img src="https://img.shields.io/badge/YouTube-FF0000?logo=youtube&amp;logoColor=white" alt="YouTube"></a>
+  <a href="https://www.instagram.com/sol.varis/"><img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+  <a href="https://www.tiktok.com/@solvaris1"><img src="https://img.shields.io/badge/TikTok-000000?logo=tiktok&amp;logoColor=white" alt="TikTok"></a>
+</p>
+
+<p align="center" dir="rtl">
+  הפרויקט חינמי. אם הוא עוזר לכם, אפשר לתמוך בפיתוח שלו:
+</p>
+
+<p align="center">
+  <a href="https://ko-fi.com/solvaris1"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?logo=kofi&amp;logoColor=white" alt="Ko-fi"></a>
+  <a href="https://buymeacoffee.com/solvaris"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee"></a>
+  <a href="https://www.patreon.com/c/Solvaris"><img src="https://img.shields.io/badge/Patreon-FF424D?logo=patreon&amp;logoColor=white" alt="Patreon"></a>
+</p>
+
+<!-- solvaris-links:end -->
