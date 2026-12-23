@@ -7,11 +7,11 @@
 **A beautiful, private new-tab page for Chrome.**
 No accounts, no tracking, no servers — just your data, on your device.
 
-[Live site](https://drummingbird1.github.io/nova-privacy/) · [Privacy policy](https://drummingbird1.github.io/nova-privacy/privacy.html) · [Releases](https://github.com/DrummingBird1/nova-privacy/releases) · [Support the project](#support)
+[Live site](https://drummingbird1.github.io/nova-privacy/) · [Privacy policy](https://drummingbird1.github.io/nova-privacy/privacy.html) · [Releases](https://github.com/DrummingBird1/nova-privacy/releases)
 
 🗺️ [Roadmap](ROADMAP.md)
 
-🌐 **Read this in other languages:** [עברית](README.he.md)
+<b>English</b> · <a href="README.he.md">עברית</a> · <a href="docs/readme/README.ar.md">العربية</a> · <a href="docs/readme/README.ru.md">Русский</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.fr.md">Français</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.pt.md">Português</a> · <a href="docs/readme/README.it.md">Italiano</a> · <a href="docs/readme/README.nl.md">Nederlands</a> · <a href="docs/readme/README.pl.md">Polski</a> · <a href="docs/readme/README.tr.md">Türkçe</a> · <a href="docs/readme/README.hi.md">हिन्दी</a> · <a href="docs/readme/README.th.md">ไทย</a> · <a href="docs/readme/README.vi.md">Tiếng Việt</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.ko.md">한국어</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a>
 
 </div>
 
@@ -101,12 +101,6 @@ All your data — settings, tasks, notes, habits — stays on your device (`chro
 
 See [Releases](https://github.com/DrummingBird1/nova-privacy/releases) for what changed in each version.
 
-## Support
-
-Nova is free, ad-free, and built independently. If it earns a spot on your new tab:
-
-[❤️ Patreon](https://www.patreon.com/c/Solvaris) · [☕ Ko-fi](https://ko-fi.com/solvaris1) · [☕ Buy Me a Coffee](https://buymeacoffee.com/solvaris)
-
 ## Contact
 
 Found a bug or have a suggestion? [Open an issue](https://github.com/DrummingBird1/nova-privacy/issues).
@@ -115,4 +109,29 @@ Found a bug or have a suggestion? [Open an issue](https://github.com/DrummingBir
 
 <div align="center">© 2026 Nova Homepage. All data stays on your device.</div>
 
-Made by Solvaris · [More games, extensions and tools](https://solvaris-website.pages.dev/)
+<!-- solvaris-links:start -->
+
+---
+
+<p align="center">
+  <b>Made by Solvaris</b><br>
+  <a href="https://solvaris-website.pages.dev/projects/nova/">Project page</a> · <a href="https://solvaris-website.pages.dev/">More apps, games and extensions</a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/@solvaris-studio"><img src="https://img.shields.io/badge/YouTube-FF0000?logo=youtube&amp;logoColor=white" alt="YouTube"></a>
+  <a href="https://www.instagram.com/sol.varis/"><img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+  <a href="https://www.tiktok.com/@solvaris1"><img src="https://img.shields.io/badge/TikTok-000000?logo=tiktok&amp;logoColor=white" alt="TikTok"></a>
+</p>
+
+<p align="center">
+  This project is free. If it helps you, you can support its development:
+</p>
+
+<p align="center">
+  <a href="https://ko-fi.com/solvaris1"><img src="https://img.shields.io/badge/Ko--fi-FF5E5B?logo=kofi&amp;logoColor=white" alt="Ko-fi"></a>
+  <a href="https://buymeacoffee.com/solvaris"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buymeacoffee&amp;logoColor=black" alt="Buy Me a Coffee"></a>
+  <a href="https://www.patreon.com/c/Solvaris"><img src="https://img.shields.io/badge/Patreon-FF424D?logo=patreon&amp;logoColor=white" alt="Patreon"></a>
+</p>
+
+<!-- solvaris-links:end -->
